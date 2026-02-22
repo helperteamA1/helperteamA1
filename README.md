@@ -1,16 +1,50 @@
-## Hi there 👋
+# 📘 Helper Team
 
-<!--
-**helperteamA1/helperteamA1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Helper Team is a student-focused academic ecosystem designed to provide structured access to:
 
-Here are some ideas to get you started:
+- 📄 Previous Year Question Papers (PYQs)
+- 📝 Semester Notes
+- 📚 Subject-wise Academic Materials
+- 🔐 Secure University Email Authentication
+- 📖 In-browser PDF Preview (No Direct Download)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎯 Vision
+
+To build a secure, contribution-based academic platform where students can access verified resources anytime, anywhere.
+
+---
+
+## 🏗️ Architecture
+
+- Backend: Django REST Framework
+- Database: PostgreSQL
+- Authentication: University Mail Verification
+- Access Control: Secure PDF Streaming
+- Deployment: (To be updated)
+
+---
+
+## 🤝 Contribution Model
+
+Students contribute:
+- PYQs
+- Notes
+- Study Materials
+
+Resources are verified and then published securely.
+
+---
+
+## 🚀 Roadmap
+
+- [x] Authentication System
+- [x] Resource Upload System
+- [ ] Advanced Access Control
+- [ ] Admin Verification Dashboard
+- [ ] Scalable Cloud Deployment
+
+---
+
+Built with ❤️ by Helper Team
