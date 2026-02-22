@@ -16,16 +16,6 @@ To build a secure, contribution-based academic platform where students can acces
 
 ---
 
-## 🏗️ Architecture
-
-- Backend: Django REST Framework
-- Database: PostgreSQL
-- Authentication: University Mail Verification
-- Access Control: Secure PDF Streaming
-- Deployment: (To be updated)
-
----
-
 ## 🤝 Contribution Model
 
 Students contribute:
@@ -37,13 +27,6 @@ Resources are verified and then published securely.
 
 ---
 
-## 🚀 Roadmap
-
-- [x] Authentication System
-- [x] Resource Upload System
-- [ ] Advanced Access Control
-- [ ] Admin Verification Dashboard
-- [ ] Scalable Cloud Deployment
 
 ---
 
